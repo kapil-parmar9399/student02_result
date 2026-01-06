@@ -1,0 +1,37 @@
+<link rel="stylesheet" href="/static/style.css">
+<div class="container">
+<h2>Edit Student</h2>
+
+<form method="post">
+
+    <label>Roll No</label><br>
+    <input type="text" name="roll_no" value="{{ student.roll_no }}" required>
+    <br><br>
+
+    <label>Name</label><br>
+    <input type="text" name="name" value="{{ student.name }}" required>
+    <br><br>
+
+    <label>DOB</label><br>
+    <input type="date" name="dob" value="{{ student.dob }}" required>
+    <br><br>
+
+    <label>Subject 1</label><br>
+    <input type="number" name="sub1" value="{{ result.sub1 if result else '' }}" required>
+    <br><br>
+
+    <label>Subject 2</label><br>
+    <input type="number" name="sub2" value="{{ result.sub2 if result else '' }}" required>
+    <br><br>
+
+    <label>Subject 3</label><br>
+    <input type="number" name="sub3" value="{{ result.sub3 if result else '' }}" required>
+    <br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+<br>
+<a href="/dashboard">Back to Dashboard</a>
+
+</div>

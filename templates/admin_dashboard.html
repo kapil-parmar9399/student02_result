@@ -1,0 +1,38 @@
+<link rel="stylesheet" href="/static/style.css">
+<div class="container">
+<h2>Admin Dashboard</h2>
+
+<a href="/add-student">➕ Add Student</a> |
+<a href="/add-result">➕ Add Result</a>
+
+<br><br>
+
+<table>
+<tr>
+  <th>Roll</th>
+  <th>Name</th>
+  <th>DOB</th>
+  <th>Sub1</th>
+  <th>Sub2</th>
+  <th>Sub3</th>
+  <th>Total</th>
+  <th>Action</th>
+</tr>
+
+{% for d in data %}
+<tr>
+  <td>{{ d.roll }}</td>
+  <td>{{ d.name }}</td>
+  <td>{{ d.dob }}</td>
+  <td>{{ d.sub1 }}</td>
+  <td>{{ d.sub2 }}</td>
+  <td>{{ d.sub3 }}</td>
+  <td>{{ d.total }}</td>
+  <td class="actions">
+    <a href="/edit-student/{{ d.id }}">✏ Edit</a>
+    <a href="/delete-student/{{ d.id }}" onclick="return confirm('Delete?')">🗑 Delete</a>
+  </td>
+</tr>
+{% endfor %}
+</table>
+</div>

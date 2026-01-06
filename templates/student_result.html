@@ -1,0 +1,17 @@
+<link rel="stylesheet" href="/static/style.css">
+<div class="container">
+<h2>Result</h2>
+
+<p><b>Name:</b> {{ student.name }}</p>
+<p><b>Roll:</b> {{ student.roll_no }}</p>
+
+<table>
+<tr><th>Sub1</th><th>Sub2</th><th>Sub3</th><th>Total</th></tr>
+<tr>
+<td>{{ result.sub1 }}</td>
+<td>{{ result.sub2 }}</td>
+<td>{{ result.sub3 }}</td>
+<td>{{ result.sub1 + result.sub2 + result.sub3 }}</td>
+</tr>
+</table>
+</div>
